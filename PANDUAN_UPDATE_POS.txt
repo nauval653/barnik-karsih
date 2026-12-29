@@ -1,0 +1,20 @@
+PEMBARUAN TAMPILAN KASIR / POS - BARNIK KARSIH
+
+Perubahan:
+1. Layout Kasir / POS dibuat dua panel seperti gambar referensi.
+2. Panel kiri menampilkan katalog barang dalam kartu 3 kolom (2 kolom pada layar ponsel), foto, kode, nama, harga, dan stok.
+3. Pencarian barang mendukung nama, kode barang, kategori, merek, dan vendor.
+4. Panel kanan menampilkan struk, Qty, subtotal, diskon, total akhir, pembayaran, kembalian, serta tombol Bayar & Cetak Struk.
+5. Fitur pairing Bluetooth yang sudah ada tetap disediakan pada baris ringkas di atas POS.
+6. Proses transaksi tetap menggunakan proses_transaksi.php dan database yang sama.
+
+CARA PEMASANGAN:
+- Backup folder aplikasi dan database terlebih dahulu.
+- Ekstrak ZIP ini.
+- Salin/replace folder aplikasi dari ZIP ke htdocs (atau replace file kasir.php saja jika ingin mempertahankan file lain).
+- Tidak ada perubahan struktur database yang diperlukan.
+- Login kembali dan buka menu Kasir / POS.
+
+CATATAN:
+- Foto produk menggunakan gambar_file atau gambar_url yang telah tersimpan di Master Barang.
+- Pairing Bluetooth melalui browser hanya kompatibel dengan perangkat BLE/GATT tertentu. Printer Bluetooth Classic/SPP perlu dipasangkan melalui Android dan menggunakan aplikasi bridge yang sesuai.

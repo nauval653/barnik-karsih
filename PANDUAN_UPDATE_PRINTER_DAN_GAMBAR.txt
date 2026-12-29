@@ -1,0 +1,27 @@
+PEMBARUAN APLIKASI BARNIK KARSIH
+
+1. Salin folder aplikasi ke htdocs XAMPP seperti biasa. Database tetap toko_karsih.
+2. Jika mengimpor database dari file toko_karsih.sql yang disertakan, kolom gambar_url dan gambar_file sudah tersedia.
+3. Jika database lama sudah ada, buka phpMyAdmin > database toko_karsih > tab Import, lalu import upgrade_database_gambar.sql (jalankan hanya satu kali). Aplikasi juga mencoba menambahkan kolom otomatis saat halaman Barang dibuka.
+4. Pastikan folder uploads/barang dapat ditulis oleh PHP. Foto upload hanya menerima JPG/JPEG maksimal 4 MB. LINK gambar harus URL http/https yang dapat diakses publik.
+5. Menu Data Master Barang: Tambah/Edit Barang > masukkan LINK gambar atau upload JPG. Foto upload lebih diprioritaskan jika keduanya diisi.
+6. Foto barang juga ditampilkan pada kartu produk di menu Kasir.
+
+PRINTER BLUETOOTH ANDROID
+- Sistem struk menggunakan dialog cetak Android/browser dan layout thermal 58 mm.
+- Pairing printer dari pengaturan Bluetooth Android terlebih dahulu. Untuk printer Bluetooth Classic (SPP) yang umum dipakai printer thermal, browser web tidak bisa mengakses koneksi SPP secara langsung. Karena itu gunakan aplikasi/layanan cetak Android yang kompatibel (misalnya RawBT atau layanan vendor printer) dan pilih layanan/printer tersebut dari dialog cetak.
+- Pada beberapa perangkat, menu layanan cetak perlu diaktifkan di Setelan Android > Koneksi/Perangkat terhubung > Printing. Nama menu dapat berbeda antar merek HP.
+- Untuk kertas 80 mm, sesuaikan ukuran kertas di layanan/aplikasi printer.
+- Cetak langsung tanpa dialog bergantung pada aplikasi layanan printer dan model printer; tidak semua printer Bluetooth mendukung cetak dari browser.
+
+CATATAN
+File asli dan modul aplikasi lain tetap dipertahankan. Disarankan backup folder dan database sebelum mengganti aplikasi lama.
+
+
+UPDATE LANJUTAN - PAIRING BLUETOOTH & ZOOM FOTO (04-12-2026)
+- Menu Kasir memiliki tombol Pairing Bluetooth, Tes Koneksi, dan Putuskan.
+- Pairing browser menggunakan Web Bluetooth (BLE/GATT) pada browser/perangkat yang mendukung.
+- Perangkat terpilih disimpan pada browser untuk memudahkan koneksi kembali.
+- Banyak printer thermal 58/80mm memakai Bluetooth Classic (SPP), bukan BLE. Browser Android tidak dapat melakukan pairing SPP secara langsung. Untuk tipe tersebut pasangkan printer dari Pengaturan Android lalu gunakan aplikasi RawBT/bridge yang sesuai.
+- Menu Barang: klik thumbnail foto untuk membuka preview besar. Tombol Perbesar/Perkecil dan Reset tersedia.
+- Tidak ada perubahan skema database pada pembaruan ini.
